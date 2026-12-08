@@ -1,0 +1,56 @@
+name: qwen_vl
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  # --------------------
+  # Python
+  # --------------------
+  - python=3.10
+  - pip
+
+  # --------------------
+  # PyTorch
+  # --------------------
+  - pytorch=2.5.*
+  - torchvision=0.20.*
+  - torchaudio=2.5.*
+  - pytorch-cuda=12.1
+
+  # --------------------
+  # Image Processing
+  # --------------------
+  - pillow=9.4.0
+  - libtiff=4.5.*
+  - libjpeg-turbo
+  - zlib
+
+  # --------------------
+  # Common packages
+  # --------------------
+  - numpy
+  - pandas
+  - matplotlib
+  - tqdm
+
+  - pip:
+      # HuggingFace
+      - transformers>=4.51.0
+      - accelerate>=1.0.0
+      - safetensors
+      - tokenizers
+      - sentencepiece
+      - protobuf
+
+      # Qwen
+      - qwen-vl-utils
+
+      # Vision
+      - opencv-python-headless
+      - decord
+
+      # 后续如果需要4bit量化，提前安装
+      #- bitsandbytes

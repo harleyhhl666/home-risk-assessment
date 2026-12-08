@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
+images/
+videos/
+raw_videos/
+processed_videos/
+frames/
+logs/
+qwen_results/
+image_outputs/
+video_outputs/
